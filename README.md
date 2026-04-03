@@ -58,11 +58,24 @@ This work introduces:
 semantic-resource-allocation-6g/
 │
 ├── paper/
+│   ├── main.tex
+│   ├── references.bib
+│   └── pdf/
+│       └── final_paper.pdf
+│
 ├── code/
 │   └── Simulation.py
+│
 ├── results/
-├── requirements.txt
-└── README.md
+│   ├── stress_scenario.png
+│   ├── queue_evolution.png
+│   ├── tail_delay_distribution.png
+│   ├── utility_comparison.png
+│   └── alpha_sensitivity.png
+│
+├── README.md
+└── requirements.txt
+
 ```
 
 ---
